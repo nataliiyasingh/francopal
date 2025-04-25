@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Dokdo&display=swap');
+
+body {
+    font-family: 'Dokdo', cursive;
+    background-color: #F4E7E1;
+    margin: 0;
+    display: flex;
+}
+.container {
+    display: flex;
+    width: 100%;
+}
+.sidebar {
+    width: 150px;
+    background-color: #A0B391;
+    height: 150vh;  
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+
+}
+.sidebar ul {
+    list-style-type: none; 
+    padding: 0; 
+    margin: 0; 
+}
+
+.sidebar li {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    font-size: 25px;
+    cursor: pointer;
+    gap: 10px; 
+}
+
+.main-content {
+    flex-grow: 1;
+    padding: 20px;
+}
+
+.title {
+    font-size: 70px;
+    color: #A0B391;
+    font-weight: bold;
+    text-align: left;
+    margin-top: 20px;
+}
+.subtitle {
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    background-color: #FFB6C1;
+    width: 800px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.card h3 {
+    font-size: 40px;
+    margin:0;
+    color: #fef9f1
+}
+.card p{
+    font-size: 35px;
+    margin:0;
+    color:#161616
+}
+.card img {
+    width: 100px;
+    height: auto;
+}
+
+.top-right {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.gems, .user {
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+}

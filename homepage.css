@@ -1,0 +1,43 @@
+body {
+    font-family: 'Dokdo', cursive;
+    background-color: #f4e7e1;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.homepage {
+    display: flex;
+    flex-direction: column;
+    justify-content:first baseline;
+    align-items: center;
+    height: 100vh;
+}
+
+.title {
+    font-size: 120px;
+    color: #A0B391; 
+    margin-bottom: 2px;
+}
+
+.slogan {
+    font-size: 30px;
+    color: rgb(25, 24, 24);
+    margin-bottom: 40px;
+}
+
+.btn {
+    background-color: #FFB6C1; 
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 10px;
+    font-family: 'Dokdo', cursive; 
+}
+
+.btn:hover {
+    background-color: #ff9aad; 
+}
